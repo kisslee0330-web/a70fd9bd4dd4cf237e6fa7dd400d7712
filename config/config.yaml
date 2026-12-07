@@ -99,6 +99,21 @@ platforms:
     - id: "zhihu"
       name: "知乎"
       expected_domain: "zhihu.com"
+    - id: "aihot"
+      name: "AI 热点"
+      expected_domain: "aihot.news"
+    - id: "ithome"
+      name: "IT之家"
+      expected_domain: "ithome.com"
+    - id: "juejin"
+      name: "掘金"
+      expected_domain: "juejin.cn"
+    - id: "github"
+      name: "GitHub 热门"
+      expected_domain: "github.com"
+    - id: "hackernews"
+      name: "Hacker News"
+      expected_domain: "news.ycombinator.com"
 
 
 
